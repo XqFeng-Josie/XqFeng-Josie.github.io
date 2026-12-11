@@ -1,3 +1,6 @@
 .DS_Store
 *.gem
 1/
+
+# LaTeX build output
+resume/latex/build/

@@ -17,8 +17,8 @@ window.SITE_CONFIG = {
   ],
   notes: '* Equal contribution   † Corresponding author',
   links: {
-    paper: '',          // PDF
-    arxiv: '',
+    paper: 'https://arxiv.org/pdf/2611.33492',          // PDF
+    arxiv: 'https://arxiv.org/abs/2611.33492',
     code: 'https://github.com/XqFeng-Josie/EvOrderBench',
     dataset: 'https://huggingface.co/datasets/xiaoqinfeng/EvOrderBench'
   }

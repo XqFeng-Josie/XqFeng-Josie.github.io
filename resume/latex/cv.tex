@@ -1,0 +1,323 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage{resume}
+
+\begin{document}
+
+
+% ----- Header -----
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{\Large Xiaoqin Feng}
+    %  (\textbf{\Large 冯小琴})  
+    
+    & \textbf{\Large Curriculum Vitae}\\
+
+    \href{https://xqfeng-josie.github.io/}{xqfeng-josie.github.io} \textbar~\href{mailto:xiaoqinf@usc.edu}{xiaoqinf@usc.edu} \textbar~{+1 (213) 636-5366}
+    & {Los Angeles, CA 90017}\\
+    \href{https://scholar.google.com/citations?user=-rW26N0AAAAJ}{Google Scholar} \textbar~\href{https://github.com/XqFeng-Josie}{GitHub}
+    & 
+    \end{tabular*}
+% ----- Introduction -----
+\section{\textbf{Introduction}}
+
+\small
+
+
+M.S. student in Artificial Intelligence at the University of Southern California (USC), focusing on LLM-based agent systems, generative models, and production-scale AI deployment. My research and engineering work spans LLM-based agentic systems, speech and NLP models, large-scale data pipelines, rigorous model evaluation frameworks, and reliable backend services.
+
+% ----- Education -----
+
+\section{\textbf{Education}}
+\eduItem
+  {M.S. in Artificial Intelligence, 
+   \href{https://www.usc.edu/}{University of Southern California (USC)}}
+  {Sep. 2025 -- May 2027 (expected)}
+\eduItem
+  {M.S. in Software Engineering, 
+   \href{https://english.bjut.edu.cn/}{Beijing University of Technology (BJUT)}}
+  {Sep. 2016 -- May 2019}
+\eduItem
+  {B.E. in Computer Science, 
+   \href{https://english.swun.edu.cn/}{Southwest Minzu University (SMU) - ``Top 5'' of 154 students}}
+  {Sep. 2012 -- Jul. 2016}
+\vspace{-20pt}   % tighten gap before next section
+
+
+% ----- Professional Experience -----
+\section{\textbf{Professional Experience}}
+
+\resumeSubHeadingListStartNoLabel
+
+\resumeSubheadingSimple
+{AI Engineer Intern {\href{https://www.wyze.com/}{[Wyze]}}}{{Jul. 2026 -- Present}}
+\resumeItemListStart
+
+\listItem{}{\textbf{AI Audio Agent:} Building a multimodal, proactive agent for Wyze camera products that can hear, see, and speak, initiating conversations based on what it observes. Contributing to agent system development, on-device performance validation, and product design discussions for real-time interaction on edge hardware.}
+
+\listItem{\textbf{Voice Agent Model:} Developing a voice agent model to better support voice interaction across Wyze products.}
+
+\listItem{\textbf{Edge Speech Models:} Optimized language identification (LID) and speech-to-intent models for Wyze Edge AI, tailored to on-device product use cases.}
+
+
+\resumeItemListEnd
+
+
+\resumeSubheadingSimple
+{Research Assistant {\href{https://www.usc.edu/}{[University of Southern California]}}}{Oct. 2025 -- May 2026}
+\resumeItemListStart
+\listItem{}{Conducted research on LLM-based agentic systems with Prof. Yue Wang at the \href{https://psi-lab.ai/}{Physical Superintelligence Lab}, focusing on computer-use and research agents, tool-use planning, execution robustness, and failure modes.}
+\listItem{\textbf{FARBench} (co-first author): a benchmark of whether LLM agents can conduct autonomous research; contributed across the full project, designing research tasks, building the agent evaluation harness, and running the evaluation pipeline \href{https://xqfeng-josie.github.io/FARBench/}{[Project]}.}
+\resumeItemListEnd
+
+
+% \resumeSubheadingSimple
+% {Part-time Intern {\href{https://www.mobvoi.com/}{[Mobvoi - IT Company]}}}{Aug. 2025 -- Mar. 2026}
+% \resumeItemListStart
+% \listItem{}{
+% Optimized production speech models and LLM-based multi-agent workflows; supported data pipelines and system integration for reliable deployment.
+% }
+
+% \resumeItemListEnd
+
+
+
+
+\resumeSubheadingSimple
+{Tech Lead {\href{https://www.mobvoi.com/}{[Mobvoi]}}}{May 2023 -- Jul. 2025}
+\resumeItemListStart
+
+\listItem{}{\textbf{Agents:} Built a production-grade LLM agent framework (tool calling, multi-agent orchestration, safety guardrails, runtime monitoring, anomaly detection) for generative AI products, significantly improving creator productivity and user experience.}
+
+\listItem{}{\textbf{Speech-LLM:} Launched and iterated multiple generations of large-scale speech-LLM models enabling high-fidelity speech synthesis, 3-second voice cloning, dialect and style transfer, and fine-grained controllability; achieved end-to-end RTF of 0.3 and MOS scores of 4.8–4.9 in production.}
+
+
+
+
+\listItem{}{\textbf{Backend:} Designed and deployed distributed speech-LLM services for consumer AI products and API clients, sustaining 99\% availability and processing millions of daily requests at scale.}
+
+\listItem{}{\textbf{Data Engineering:} Led large-scale multimodal (text/audio/image) data engineering, establishing data collection standards, dataset versioning, automated quality control, and scalable training/evaluation pipelines with strong emphasis on data safety, compliance, and responsible AI practices. Managed 4M+ hours of high-quality audio data, enabling data commercialization initiatives that generated seven-figure revenue.}
+
+
+\listItem{}{\textbf{Evaluation:} Built comprehensive evaluation systems for LLM, speech, and video models, covering algorithmic metrics and real-world product scenarios. Established human evaluation benchmarks and automated regression pipelines, reducing evaluation turnaround to 5–24 hours with automatically generated, production-ready reports. Integrated online user data into continuous feedback loops to enable data-driven optimization and stable model releases.}
+
+
+
+\listItem{}{\textbf{Collaboration:} Led cross-functional coordination across data, product, marketing, and engineering teams, aligning resources and driving end-to-end AI feature delivery from development to product launch.}
+
+\listItem{}{\textbf{Leadership:} Led and mentored 3+ junior engineers/interns, providing technical guidance across ML, data, and product delivery.}
+    
+  \resumeItemListEnd
+
+
+\resumeSubheadingSimple
+{Speech Algorithm Engineer {\href{https://www.mobvoi.com/}{[Mobvoi]}}}{Jul. 2019 -- May 2023}
+    % {\href{https://www.mobvoi.com/}{[Mobvoi]}} {Beijing, China}     
+\resumeItemListStart
+
+\listItem{}{\textbf{Speech \& NLP:} Led development and optimization of core speech and NLP modules, including multilingual TTS, text normalization, G2P conversion, prosody modeling, and emotion recognition, enhancing model accuracy, naturalness, and robustness in production systems.}
+
+\listItem{}{\textbf{Backend \& Services:} Designed and built C++ speech backend services exposing scalable TTS/NLP APIs that powered a consumer speech product from 0-to-1 launch to tens of millions of users, improving large-scale service reliability to 99\% availability through deployment hardening, monitoring, performance optimization, and incident response.}
+
+\listItem{}{\textbf{Data:} Established standardized annotation guidelines, workflows, and quality assurance processes for speech data representation, including prosody, pronunciation, emotion, and stress. Led the data team to produce 10,000+ hours of high-quality annotated audio across 8+ languages.}
+
+\listItem{}{\textbf{Collaboration:} Drove cross-functional delivery with PM and infra teams to ship AI features from prototype to production.}
+
+
+
+
+    \resumeItemListEnd
+  
+  
+
+\resumeSubheadingSimple
+    {Research Intern {\href{https://www.100tal.com/en-us/}{[TAL Education Group]}} }{Aug. 2018 -- Dec. 2018}
+    % {\href{https://ai.100tal.com/}{TAL AI Lab}}{Beijing, China}
+    \resumeItemListStart
+
+    \listItem{}{
+    Developed a Deep Knowledge Tracing (DKT) model using graph-based embeddings and distance metrics to model and evaluate student knowledge progression.
+    }
+    
+    \listItem{}{
+    Co-authored a paper accepted at \href{https://arxiv.org/pdf/1909.00372.pdf}{\emph{AIED 2019}}; received the Outstanding Intern Award for research contributions.}
+
+    \resumeItemListEnd
+
+  
+\resumeSubHeadingListEnd
+
+\section{\textbf{Projects}}
+
+\resumeSubHeadingListStartNoLabel
+
+\resumeSubheadingSimple
+{AI-Powered Audio Visualization Platform {\href{https://qinzhi.org}{[qinzhi.org]}}}
+{Nov. 2025 -- Present}
+
+\resumeItemListStart
+\listItem{}{Designed and deployed an AI-driven audio visualization and dubbing platform, implementing scalable serverless backend infrastructure on GCP to enable high-fidelity speech processing and real-time interactive editing.}
+
+\resumeItemListEnd
+
+% \resumeSubheadingSimple
+% {AI For Education Research \href{https://github.com/XqFeng-Josie/AI_Education_Paper_Replicate}{[GitHub]}}
+% {Oct. 2025 -- Dec. 2025}
+
+% \resumeItemListStart
+%     \listItem{}{Collaborated on a research survey in AI-driven educational benchmarking, combining structured literature analysis with empirical validation. Applied LLM-based optimization techniques—prompt engineering, agent workflows, synthetic data augmentation, and supervised fine-tuning (SFT)—to improve model performance across educational benchmarks.}
+% \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+% ----- Skills -----
+  
+
+
+\section{\textbf{Technical Skills}}
+\resumeSubHeadingListStart
+\listItem{\textbf{Languages:} Python, C/C++, Bash/Shell, SQL, TypeScript}
+\listItem{\textbf{AI and Machine Learning:} LLM integration, agent systems, MCP, prompt engineering, benchmark evaluation, speech \& NLP, multimodal learning}
+\listItem{\textbf{Backend and Systems:} backend services, APIs, distributed systems, AI model serving, monitoring, CI/CD}
+\listItem{\textbf{Data Engineering:} large-scale datasets, data analysis, dataset construction, data quality, visualization, versioning}
+\listItem{\textbf{DevOps and ML Tools:} Git, Docker, Linux, Kubernetes, cloud infrastructure (AWS, GCP, Azure); PyTorch, TensorFlow, scikit-learn, pandas, NumPy, vLLM, Streamlit, ONNX, LoRA}
+\listItem{\textbf{AI Coding Tools:} Cursor, Antigravity, Claude Code, Windsurf}
+\resumeSubHeadingListEnd
+
+% ----- Teaching & Publications (cv only) -----
+
+\section{\textbf{Teaching Experience}}
+\resumeSubHeadingListStartNoLabel
+
+\resumeSubheading
+{Teaching Assistant -- Embedded System Design Practice}{2018}{Beijing University of Technology}{Beijing, China}
+\resumeItemListStart
+\listItem{Supported instruction and labs for $\sim$80 M.S. students annually.}
+\resumeItemListEnd
+
+\resumeSubheading
+{Industry Mentor -- Speech \& NLP Internship Program}{2021 -- 2025}{Mobvoi}{Beijing, China}
+\resumeItemListStart
+\listItem{Mentored 3 interns annually on speech/NLP research and engineering projects.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\section{\textbf{Publications}}
+\subsection{Papers}
+
+
+{\footnotesize \textsuperscript{\textdagger}\,Equal contribution.}
+\resumeSubHeadingListStart
+
+\listItem{
+    Jiajun X\textsuperscript{\textdagger}, \textbf{\underline{Xiaoqin F}}\textsuperscript{\textdagger}, Yanru W, Jiageng M, Yue W.
+    \emph{FARBench: How Far Are LLM Agents from Autonomous Research?}
+    In preparation, 2026.
+    \href{https://xqfeng-josie.github.io/FARBench/}{[Project]}
+}
+
+\listItem{
+    \textbf{\underline{Xiaoqin F}}, Yuqi L, Weilun F, et al.
+    \emph{TTS-Q: Speaker-Aware Post-Training Quantization of Text-to-Speech Diffusion Transformers}.
+    arXiv preprint, 2026.
+    \href{https://arxiv.org/abs/2610.12474}{[PDF]}
+}
+
+\listItem{
+    \textbf{\underline{Xiaoqin F}}\textsuperscript{\textdagger}, Yuqi L\textsuperscript{\textdagger}, Xinyuan L, et al.
+    \emph{EvOrderBench: When Do Sampled Frames Establish Event Order?}
+    arXiv preprint, 2026.
+    \href{https://arxiv.org/abs/2611.33492}{[PDF]} \href{https://xqfeng-josie.github.io/EvOrderBench/}{[Project]}
+}
+
+\listItem{
+    Xinsheng W, \textbf{\underline{Xiaoqin F}}, et al.
+    \emph{Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens}.
+    arXiv preprint, 2025.
+    \href{https://arxiv.org/pdf/2503.01710}{[PDF]}
+}
+
+\listItem{
+    Dongsheng W, \textbf{\underline{Xiaoqin F}},  Zeming L, et al.
+    \emph{2M-NER: Contrastive Learning for Multilingual and Multimodal NER with Language and Modality Fusion}.
+    Applied Intelligence, 2024.
+    \href{https://arxiv.org/pdf/2404.17122}{[PDF]}
+}
+
+\listItem{
+    Wenjiang C\textsuperscript{\textdagger}, \textbf{\underline{Xiaoqin F}}\textsuperscript{\textdagger}, Yunlin C, et al.
+    \emph{Multi-granularity Semantic and Acoustic Stress Prediction for Expressive TTS}.
+    APSIPA ASC, 2023.
+    \href{https://xqfeng-josie.github.io/resume/publications/APSIPA2023.pdf}{[PDF]} \href{https://xqfeng-josie.github.io/stress/}{[Project]}
+}
+
+
+\listItem{
+    Jipeng Z, \textbf{\underline{Xiaoqin F}}.
+    \emph{Prosody Prediction with Discriminative Representation Method}.
+    PRML, 2022.
+    \href{https://xqfeng-josie.github.io/resume/publications/PRML2022.pdf}{[PDF]}
+}
+
+\listItem{
+    \textbf{\underline{Xiaoqin F}}, Rong X, et al.
+    \emph{Population Statistics Algorithm Based on MobileNet}.
+    Journal of Physics: Conference Series (JPCS), 2019.
+    \href{https://iopscience.iop.org/article/10.1088/1742-6596/1237/2/022045/pdf}{[PDF]}
+}
+
+\listItem{
+    Zhiwei W, \textbf{\underline{Xiaoqin F}}, et al.
+    \emph{Deep Knowledge Tracing with Side Information}.
+    AIED, 2019.
+    \href{https://arxiv.org/pdf/1909.00372.pdf}{[PDF]}
+}
+
+\resumeSubHeadingListEnd
+
+
+
+\subsection{Patents}
+{\footnotesize 10 granted Chinese patents in speech, NLP, and LLM.}
+\resumeSubHeadingListStart
+\listItem{
+    \textbf{First inventor (6)}:
+    \href{https://patentimages.storage.googleapis.com/eb/a3/ff/c7f421a2479193/CN111078898A.pdf}{CN111078898A}
+    ~\href{https://patentimages.storage.googleapis.com/fe/b4/36/88289411077a24/CN110970013A.pdf}{CN110970013A}
+    ~\href{https://patentimages.storage.googleapis.com/21/49/42/cc44d1912bae5a/CN111145724A.pdf}{CN111145724A}
+    ~\href{https://patentimages.storage.googleapis.com/88/b7/5d/39de7ea656535d/CN115470351A.pdf}{CN115470351A}
+    ~\href{https://patentimages.storage.googleapis.com/01/b9/49/a09d37308252cd/CN115470350A.pdf}{CN115470350A}
+    ~\href{https://patentimages.storage.googleapis.com/c5/27/68/88179b387d38b0/CN115547289A.pdf}{CN115547289A}
+   
+}
+\listItem{
+    \textbf{Co-inventor (4)}:
+    \href{https://patentimages.storage.googleapis.com/45/cb/e2/b6f72dff3b4e7a/CN111079428A.pdf}{CN111079428A}
+    ~\href{https://patentimages.storage.googleapis.com/65/15/b6/59abb36b2967b7/CN111178042A.pdf}{CN111178042A}~\href{https://patentimages.storage.googleapis.com/2c/cf/ed/98fa9d6ba76c1b/CN115578998A.pdf}{CN115578998A}
+    ~\href{https://patentimages.storage.googleapis.com/c9/98/01/68b4501618663a/CN116013251A.pdf}{CN116013251A}  
+}
+\resumeSubHeadingListEnd
+
+
+% \subsection{Theses}
+
+
+% \resumeSubHeadingListStart
+% \listItem{
+%     \textbf{Xiaoqin Feng}. 2019.
+%     \emph{Research on multi-scene video intelligent processing system and scheduling management algorithm}.
+%     In the Institute of Software Engineering. Beijing University of Technology.
+    
+%     % 78 pages. \textbf{Master Thesis}.
+%     % \href{https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CMFD&dbname=CMFD202001&filename=1020712326.nh&uniplatform=NZKPT&v=XtYHOu09BhjGvbrMuMmlSi9l96OqSOldwc_FwFw0TvQu98-1IyifhLizL1Cux6-l}{https://kns.cnki.net/master\_thesis.pdf}
+% }
+% \listItem{
+%     \textbf{Xiaoqin Feng}. 2016.
+%     \emph{Intelligent Laboratory Management System}.
+%     In the Institute of Computer Science and Engineering. Southwest Minzu University. 
+    
+%     % 37 pages. \textbf{Bachelor Thesis}. 
+% }
+% \resumeSubHeadingListEnd
+
+
+
+\end{document}
